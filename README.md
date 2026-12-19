@@ -24,17 +24,6 @@
   <img src="https://skillicons.dev/icons?i=js,react,html,css,nodejs,express,python,java,mysql,git,github,vscode" alt="Tech stack icons" />
 </p>
 
-### 📊 GitHub stats
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Gyan0205&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gyan0205&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
-</p>
-
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=Gyan0205&hide_border=true&theme=tokyonight" alt="GitHub streak" />
-</p>
-
 ---
 
 <p align="center"><i>Thanks for visiting! ⭐ Star a repo if you find it useful.</i></p>
