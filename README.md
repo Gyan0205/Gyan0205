@@ -21,7 +21,7 @@
 ### 🛠️ Tech stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,html,css,nodejs,express,python,java,cpp,mongodb,mysql,git,github,vscode" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=js,react,html,css,nodejs,express,python,java,mysql,git,github,vscode" alt="Tech stack icons" />
 </p>
 
 ### 📊 GitHub stats
